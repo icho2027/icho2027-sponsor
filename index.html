@@ -158,8 +158,8 @@
         <a href="#explorer" class="px-3 py-2 rounded-lg hover:text-teal-600 hover:bg-teal-50">國家隊探索</a>
         <a href="#tiers" class="px-3 py-2 rounded-lg hover:text-teal-600 hover:bg-teal-50 hidden xl:inline-block">贊助等級</a>
         <a href="#calculator" class="px-3 py-2 rounded-lg hover:text-teal-600 hover:bg-teal-50">試算器</a>
-        <a href="#sponsors" class="px-3 py-2 rounded-lg hover:text-teal-600 hover:bg-teal-50">贊助企業</a>
         <a href="#venues" class="px-3 py-2 rounded-lg hover:text-teal-600 hover:bg-teal-50">場館賽程</a>
+        <a href="#sponsors" class="px-3 py-2 rounded-lg hover:text-teal-600 hover:bg-teal-50">贊助企業</a>
         <a href="https://2027icho.k12ea.gov.tw/" target="_blank" rel="noopener" class="px-3 py-2 rounded-lg hover:text-teal-600 hover:bg-teal-50 inline-flex items-center gap-1">大會官網<i data-lucide="external-link" class="w-3.5 h-3.5"></i></a>
       </nav>
       <div class="flex items-center gap-2">
@@ -173,8 +173,9 @@
       <a href="#explorer" class="block px-3 py-3 rounded-lg hover:bg-mist">國家隊探索</a>
       <a href="#tiers" class="block px-3 py-3 rounded-lg hover:bg-mist">贊助等級</a>
       <a href="#calculator" class="block px-3 py-3 rounded-lg hover:bg-mist">試算器</a>
-      <a href="#sponsors" class="block px-3 py-3 rounded-lg hover:bg-mist">贊助企業</a>
       <a href="#venues" class="block px-3 py-3 rounded-lg hover:bg-mist">場館與賽程</a>
+      <a href="#budget" class="block px-3 py-3 rounded-lg hover:bg-mist">總預算</a>
+      <a href="#sponsors" class="block px-3 py-3 rounded-lg hover:bg-mist">贊助企業</a>
       <a href="#contact" class="block px-3 py-3 rounded-lg hover:bg-mist">聯絡我們</a>
       <a href="https://2027icho.k12ea.gov.tw/" target="_blank" rel="noopener" class="block px-3 py-3 rounded-lg hover:bg-mist">大會官網 ↗</a>
       <button data-open-form class="btn-primary w-full mt-1 px-4 py-3 rounded-xl">立即認養</button>
@@ -258,7 +259,7 @@
       <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4">
         <div class="reveal card rounded-2xl p-6">
           <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center"><i data-lucide="sprout" class="w-5 h-5"></i></div>
-          <div class="mt-4 text-xs font-display font-bold text-teal tracking-widest">SUSTAINABLE</div>
+          <div class="mt-4 text-xs font-display font-bold text-teal tracking-widest">SUSTAINABILITY</div>
           <div class="mt-1 text-lg font-black">永續化學</div>
           <p class="mt-2 text-sm text-ink-500 leading-relaxed">透過國際交流，探討化學如何回應全球挑戰，實踐對人才發展的承諾。</p>
         </div>
@@ -293,36 +294,23 @@
     <div class="reveal max-w-3xl">
       <div class="text-xs tracking-[.3em] text-teal font-display font-bold">02 · TRANSPARENT ADOPTION</div>
       <h2 class="mt-3 text-3xl sm:text-4xl font-black leading-tight">贊助不該是一筆模糊的數字<br>而是<span class="text-grad">一份看得見的承諾</span></h2>
-      <p class="mt-4 text-ink-500 leading-relaxed">我們不收用途不明的大額捐款，而是把經費拆成一筆筆具體項目。企業可以清楚知道，自己的贊助送到了哪一支國家隊、哪一場晚宴、哪些選手手上。</p>
+      <p class="mt-4 text-ink-500 leading-relaxed">除了整體企業贊助外，我們也把經費拆成一筆筆具體項目。企業可以清楚知道，自己的贊助送到了哪一支國家隊、哪一場晚宴、哪些選手手上。</p>
     </div>
 
-    <div class="mt-10 grid md:grid-cols-2 gap-5">
-      <div class="reveal min-w-0 rounded-3xl p-6 sm:p-7 bg-white/60 border border-pale">
-        <div class="flex items-center gap-3">
-          <div class="w-11 h-11 rounded-xl bg-slate-100 flex items-center justify-center"><i data-lucide="cloud-fog" class="w-5 h-5 text-slate-400"></i></div>
-          <div><div class="text-xs text-ink-300 tracking-widest font-display font-bold">TRADITIONAL</div><div class="text-xl font-bold text-ink-500">傳統大額模糊捐款</div></div>
+    <div class="mt-10">
+      <div class="reveal min-w-0 ring-brand rounded-3xl p-6 sm:p-8 bg-white shadow-xl shadow-royal/10 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-brand flex items-center justify-center"><i data-lucide="scan-eye" class="w-5 h-5 text-white"></i></div>
+            <div><div class="text-xs text-teal tracking-widest font-display font-bold">IChO 2027 MODEL</div><div class="text-xl font-bold">專款專用・小額透明認養</div></div>
+          </div>
+          <div class="mt-6 h-24 rounded-2xl bg-mist border border-pale p-4 flex flex-col justify-center">
+            <div class="flex justify-between text-xs text-ink-400 mb-2"><span>NT$ 50,000 → 1 支國家隊</span><span class="text-teal-600 font-bold">100% 可追蹤</span></div>
+            <div class="flex h-3 rounded-full overflow-hidden gap-[2px]" id="conceptBar"></div>
+            <div class="flex justify-between text-[11px] text-ink-400 mt-2 gap-1" id="conceptLabels"></div>
+          </div>
         </div>
-        <div class="mt-6 h-24 rounded-2xl bg-slate-100 border border-slate-200 flex items-center justify-center px-3">
-          <div class="flex flex-wrap justify-center items-center gap-2 sm:gap-3 text-slate-400"><span class="font-display text-base sm:text-2xl font-bold whitespace-nowrap blur-[1px]">NT$ ???,???</span><i data-lucide="arrow-right" class="w-4 h-4"></i><span class="px-3 py-1 rounded-lg bg-white text-sm">總經費池</span><i data-lucide="arrow-right" class="w-4 h-4"></i><span class="text-2xl">?</span></div>
-        </div>
-        <ul class="mt-6 space-y-3.5 text-ink-500">
-          <li class="flex gap-3"><i data-lucide="x" class="w-5 h-5 text-rose-400 shrink-0 mt-0.5"></i>單筆大額進入總經費池，資金流向難以追蹤</li>
-          <li class="flex gap-3"><i data-lucide="x" class="w-5 h-5 text-rose-400 shrink-0 mt-0.5"></i>經費被行政雜支稀釋，難向董事會或股東說明成效</li>
-          <li class="flex gap-3"><i data-lucide="x" class="w-5 h-5 text-rose-400 shrink-0 mt-0.5"></i>品牌只出現在感謝名單一角，曝光有限</li>
-          <li class="flex gap-3"><i data-lucide="x" class="w-5 h-5 text-rose-400 shrink-0 mt-0.5"></i>賽後缺乏具體成果回報與影像紀錄</li>
-        </ul>
-      </div>
-      <div class="reveal min-w-0 ring-brand rounded-3xl p-6 sm:p-7 bg-white shadow-xl shadow-royal/10">
-        <div class="flex items-center gap-3">
-          <div class="w-11 h-11 rounded-xl bg-brand flex items-center justify-center"><i data-lucide="scan-eye" class="w-5 h-5 text-white"></i></div>
-          <div><div class="text-xs text-teal tracking-widest font-display font-bold">IChO 2027 MODEL</div><div class="text-xl font-bold">專款專用・小額透明認養</div></div>
-        </div>
-        <div class="mt-6 h-24 rounded-2xl bg-mist border border-pale p-4 flex flex-col justify-center">
-          <div class="flex justify-between text-xs text-ink-400 mb-2"><span>NT$ 50,000 → 1 支國家隊</span><span class="text-teal-600 font-bold">100% 可追蹤</span></div>
-          <div class="flex h-3 rounded-full overflow-hidden gap-[2px]" id="conceptBar"></div>
-          <div class="flex justify-between text-[11px] text-ink-400 mt-2 gap-1" id="conceptLabels"></div>
-        </div>
-        <ul class="mt-6 space-y-3.5">
+        <ul class="lg:col-span-6 space-y-3.5">
           <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-teal shrink-0 mt-0.5"></i>每筆款項都對應具體項目：哪一國、哪一場晚宴、哪些禮品</li>
           <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-teal shrink-0 mt-0.5"></i>設認養專戶專款專用，賽後提供逐項結案報告與影像</li>
           <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-teal shrink-0 mt-0.5"></i>品牌與國家代表團綁定：引導立牌、官網地圖、專屬賀詞</li>
@@ -333,76 +321,41 @@
   </div>
 </section>
 
-<!-- ============ BUDGET ============ -->
-<section id="budget" class="relative py-20 sm:py-28 bg-white">
+<!-- ============ FUNDING GAP ============ -->
+<section id="gap" class="relative py-20 sm:py-28 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
-    <div class="grid lg:grid-cols-12 gap-10">
-      <div class="lg:col-span-4 reveal">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5 reveal">
         <div class="text-xs tracking-[.3em] text-teal font-display font-bold">03 · FUNDING GAP</div>
         <h2 class="mt-3 text-3xl sm:text-4xl font-black leading-tight">每一筆贊助<br>都填補<span class="text-teal">真實的缺口</span></h2>
         <p class="mt-4 text-ink-500 leading-relaxed">大會總預算 11,501 萬元，其中 8,350 萬元由政府補助，仍有 <b class="text-ink">3,151 萬元</b>需要企業共同支持。缺口主要集中在選手住宿、膳食、開閉幕典禮與實驗材料。</p>
-        <div class="mt-8 grid grid-cols-3 gap-2 text-center">
-          <div class="rounded-2xl bg-mist border border-pale p-3"><div class="text-[11px] text-ink-400">總預算</div><div class="font-display font-extrabold text-xl text-ink mt-1">11,501</div><div class="text-[10px] text-ink-300">萬元</div></div>
-          <div class="rounded-2xl bg-royal-50 border border-royal-100 p-3"><div class="text-[11px] text-ink-400">政府補助</div><div class="font-display font-extrabold text-xl text-royal mt-1">8,350</div><div class="text-[10px] text-ink-300">萬元</div></div>
-          <div class="rounded-2xl bg-teal-50 border border-teal-100 p-3"><div class="text-[11px] text-ink-400">待募集</div><div class="font-display font-extrabold text-xl text-teal-700 mt-1">3,151</div><div class="text-[10px] text-ink-300">萬元</div></div>
-        </div>
-        <div class="mt-4 h-3 rounded-full overflow-hidden flex gap-[2px]" role="img" aria-label="政府補助占 72.6%，待募集占 27.4%">
-          <div class="bg-royal" style="width:72.6%"></div><div class="bg-teal hatch" style="width:27.4%"></div>
-        </div>
-        <div class="mt-2 flex justify-between text-xs text-ink-400"><span>政府補助 72.6%</span><span>待募集 27.4%</span></div>
-        <div class="mt-6 rounded-2xl bg-white border border-teal-100 p-4">
-          <div class="flex justify-between items-baseline text-sm"><span class="font-bold text-ink-700">企業募款進度</span><span class="font-mono text-xs text-ink-400"><b class="text-teal-700 text-sm" data-sp="pct">0%</b> / 3,151 萬</span></div>
-          <div class="mt-2 h-2.5 rounded-full bg-pale overflow-hidden"><div class="h-full rounded-full bg-teal transition-all duration-1000" data-sp="bar" style="width:0"></div></div>
-          <div class="mt-2 text-xs text-ink-500">已募得 <b class="text-ink">NT$ <span data-sp="total">0</span></b>，尚差 <b class="text-ink">NT$ <span data-sp="left">0</span></b>　<a href="#sponsors" class="text-teal-700 hover:underline">看贊助名單 →</a></div>
+        <div class="mt-6 flex flex-wrap gap-3 text-sm">
+          <a href="#plans" class="btn-primary inline-flex items-center gap-2 px-5 py-2.5 rounded-xl"><i data-lucide="arrow-down" class="w-4 h-4"></i>查看認養募集項目</a>
+          <a href="#budget" class="btn-ghost inline-flex items-center gap-2 px-4 py-2.5 rounded-xl"><i data-lucide="bar-chart-3" class="w-4 h-4"></i>查看完整總預算</a>
         </div>
       </div>
 
-      <div class="lg:col-span-8 reveal">
-        <div class="card rounded-3xl p-5 sm:p-7">
-          <div class="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <div class="font-bold">各項目預算與政府補助</div>
-              <div class="text-xs text-ink-400 mt-0.5">單位：新臺幣萬元・長條總長＝該項目預算</div>
-            </div>
-            <div class="flex items-center gap-4 text-xs text-ink-500">
-              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-royal"></span>政府補助</span>
-              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-teal hatch"></span>待募集缺口</span>
-              <button id="budgetTableBtn" class="text-teal-600 hover:underline inline-flex items-center gap-1"><i data-lucide="table" class="w-3.5 h-3.5"></i><span>表格檢視</span></button>
+      <div class="lg:col-span-7 reveal">
+        <div class="card rounded-3xl p-6 sm:p-8">
+          <div class="grid grid-cols-3 gap-3 text-center">
+            <div class="rounded-2xl bg-mist border border-pale p-4"><div class="text-xs text-ink-400">總預算</div><div class="font-display font-extrabold text-2xl sm:text-3xl text-ink mt-1">11,501</div><div class="text-[11px] text-ink-300">萬元</div></div>
+            <div class="rounded-2xl bg-royal-50 border border-royal-100 p-4"><div class="text-xs text-ink-400">政府補助</div><div class="font-display font-extrabold text-2xl sm:text-3xl text-royal mt-1">8,350</div><div class="text-[11px] text-ink-300">萬元</div></div>
+            <div class="rounded-2xl bg-teal-50 border border-teal-100 p-4"><div class="text-xs text-ink-400">待募集</div><div class="font-display font-extrabold text-2xl sm:text-3xl text-teal-700 mt-1">3,151</div><div class="text-[11px] text-ink-300">萬元</div></div>
+          </div>
+          <div class="mt-5 h-3.5 rounded-full overflow-hidden flex gap-[2px]" role="img" aria-label="政府補助占 72.6%，待募集占 27.4%">
+            <div class="bg-royal" style="width:72.6%"></div><div class="bg-teal hatch" style="width:27.4%"></div>
+          </div>
+          <div class="mt-2 flex justify-between text-xs text-ink-400"><span>政府補助 72.6%</span><span>待募集 27.4%</span></div>
+          <div class="mt-6 rounded-2xl bg-mist border border-pale p-4 sm:p-5">
+            <div class="flex justify-between items-baseline text-sm"><span class="font-bold text-ink-700">企業募款進度</span><span class="font-mono text-xs text-ink-400"><b class="text-teal-700 text-sm" data-sp="pct">0%</b> / 3,151 萬</span></div>
+            <div class="mt-2.5 h-2.5 rounded-full bg-pale overflow-hidden"><div class="h-full rounded-full bg-teal transition-all duration-1000" data-sp="bar" style="width:0"></div></div>
+            <div class="mt-2.5 flex flex-wrap justify-between gap-2 text-xs text-ink-500">
+              <span>已募得 <b class="text-ink">NT$ <span data-sp="total">0</span></b>，尚差 <b class="text-ink">NT$ <span data-sp="left">0</span></b></span>
+              <a href="#sponsors" class="text-teal-700 hover:underline font-medium">看已贊助企業名單 →</a>
             </div>
           </div>
-          <div id="budgetChart" class="mt-6 space-y-3 relative"></div>
-          <div id="budgetTable" class="hidden mt-6 overflow-x-auto"></div>
-          <div id="budgetTip" class="pointer-events-none fixed z-[70] hidden card rounded-xl px-3 py-2 text-xs"></div>
-          <p class="mt-5 text-[11px] text-ink-400">資料來源：IChO 2027 招募贊助企畫書「預算結構與政府補助說明」。</p>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SPONSORS ============ -->
-<section id="sponsors" class="relative py-20 sm:py-28 bg-white border-t border-pale">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6">
-    <div class="reveal grid lg:grid-cols-12 gap-8 items-end">
-      <div class="lg:col-span-7">
-        <div class="text-xs tracking-[.3em] text-teal font-display font-bold">· OUR SPONSORS</div>
-        <h2 class="mt-3 text-3xl sm:text-4xl font-black leading-tight">感謝這些企業與基金會<br><span class="text-grad">已經和我們站在一起</span></h2>
-        <p class="mt-3 text-ink-500">以下依大會贊助等級排列，同等級依金額與登記順序。</p>
-      </div>
-      <div class="lg:col-span-5 card rounded-2xl p-5">
-        <div class="grid grid-cols-3 gap-3 text-center">
-          <div><div class="text-[11px] text-ink-400">贊助單位</div><div class="font-display text-2xl font-extrabold text-ink"><span data-sp="count">0</span><span class="text-sm text-ink-400"> 家</span></div></div>
-          <div><div class="text-[11px] text-ink-400">累計金額</div><div class="font-display text-2xl font-extrabold text-teal-700"><span data-sp="wan">0</span><span class="text-sm text-ink-400"> 萬</span></div></div>
-          <div><div class="text-[11px] text-ink-400">缺口達成</div><div class="font-display text-2xl font-extrabold text-royal" data-sp="pct">0%</div></div>
-        </div>
-        <div class="mt-4 h-2 rounded-full bg-pale overflow-hidden"><div class="h-full rounded-full bg-brand transition-all duration-1000" data-sp="bar" style="width:0"></div></div>
-      </div>
-    </div>
-    <div id="sponsorWall" class="mt-10 space-y-8"></div>
-    <div class="reveal mt-10 rounded-2xl bg-mist border border-pale p-5 sm:p-6 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
-      <div class="flex items-center gap-3"><div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0"><i data-lucide="sparkles" class="w-5 h-5"></i></div>
-        <div><div class="font-bold">貴企業的名字，也可以出現在這裡</div><div class="text-sm text-ink-500">NT$ 10,000 起即可參與，或認養一支國家代表隊。可編列明年度預算，款項於 2027 年 5 月前入帳即可。</div></div></div>
-      <button data-open-form class="btn-primary px-5 py-3 rounded-xl text-sm inline-flex items-center gap-2 shrink-0"><i data-lucide="hand-heart" class="w-4 h-4"></i>加入贊助行列</button>
     </div>
   </div>
 </section>
@@ -425,7 +378,7 @@
           <img src="assets/logo-globe.webp" alt="" class="absolute -right-16 -bottom-16 w-64 opacity-[.08] pointer-events-none">
           <div class="relative">
             <div class="inline-flex items-center gap-2 text-xs px-3 py-1 rounded-full bg-teal-50 text-teal-700 ring-1 ring-teal-100 font-bold"><i data-lucide="star" class="w-3.5 h-3.5"></i>主打方案 · 目標認養 50 國</div>
-            <h3 class="mt-4 text-3xl font-black">企業認養國家隊 <span class="font-display text-ink-400 text-xl font-semibold">Adopt a Delegation</span></h3>
+            <h3 class="mt-4 text-3xl font-black">企業認養國家隊 <span class="font-display text-ink-400 text-xl font-semibold">Support a Delegation</span></h3>
             <div class="mt-4 flex items-end gap-2"><span class="text-ink-400 mb-1">NT$</span><span class="font-display text-5xl font-extrabold text-royal">50,000</span><span class="text-ink-400 mb-1">/ 每 1 個參賽國家代表團</span></div>
             <div class="mt-8 grid sm:grid-cols-2 gap-6">
               <div>
@@ -469,7 +422,7 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <div class="reveal grid lg:grid-cols-2 gap-6 items-end">
       <div>
-        <div class="text-xs tracking-[.3em] text-teal font-display font-bold">05 · ADOPT A DELEGATION EXPLORER</div>
+        <div class="text-xs tracking-[.3em] text-teal font-display font-bold">05 · SUPPORT A DELEGATION EXPLORER</div>
         <h2 class="mt-3 text-3xl sm:text-4xl font-black">100 國代表隊認養探索</h2>
         <p class="mt-3 text-ink-500">選一支您想支持的國家代表隊，點開卡片可以看到經費用途、品牌回饋與立牌預覽。</p>
       </div>
@@ -506,7 +459,7 @@
 
     <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-sm text-ink-400">
       <span id="resultCount"></span>
-      <span class="text-[11px] inline-flex items-center gap-1"><i data-lucide="info" class="w-3.5 h-3.5"></i>參賽國依大會名單；目前全部開放認養</span>
+      <span class="text-[11px] inline-flex items-center gap-1"><i data-lucide="info" class="w-3.5 h-3.5"></i>參賽國依大會名單；認養狀態持續更新</span>
     </div>
 
     <div id="gridView" class="mt-4 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3"></div>
@@ -606,7 +559,7 @@
 </section>
 
 <!-- ============ SCHEDULE ============ -->
-<section id="venues" class="relative py-20 sm:py-28 bg-white">
+<section id="venues" class="relative py-20 sm:py-28 bands">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <div class="reveal max-w-3xl">
       <div class="text-xs tracking-[.3em] text-teal font-display font-bold">08 · VENUES</div>
@@ -625,7 +578,7 @@
   </div>
 </section>
 
-<section id="schedule" class="relative py-20 sm:py-28 bands">
+<section id="schedule" class="relative py-20 sm:py-28 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-4">
       <div>
@@ -641,7 +594,7 @@
 </section>
 
 <!-- ============ PROCESS + FAQ ============ -->
-<section id="process" class="relative py-20 sm:py-28 bg-white">
+<section id="process" class="relative py-20 sm:py-28 bands">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <div class="reveal text-center max-w-2xl mx-auto">
       <div class="text-xs tracking-[.3em] text-teal font-display font-bold">10 · HOW IT WORKS</div>
@@ -695,6 +648,80 @@
           <p class="mt-3 text-ink-500 text-sm leading-relaxed">歡迎。AI 競賽電子產品獎品可以等值實物贊助，其他實物贊助也可另案討論。</p>
         </details>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUDGET ============ -->
+<section id="budget" class="relative py-20 sm:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4 reveal">
+        <div class="text-xs tracking-[.3em] text-teal font-display font-bold">11 · TOTAL BUDGET</div>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-black leading-tight">大會總預算與<br><span class="text-teal">政府補助結構</span></h2>
+        <p class="mt-4 text-ink-500 leading-relaxed">大會總預算 11,501 萬元，其中 8,350 萬元由政府補助，仍有 <b class="text-ink">3,151 萬元</b>需要企業共同支持。各項經費明細與政府補助比例一覽如下。</p>
+        <div class="mt-8 grid grid-cols-3 gap-2 text-center">
+          <div class="rounded-2xl bg-mist border border-pale p-3"><div class="text-[11px] text-ink-400">總預算</div><div class="font-display font-extrabold text-xl text-ink mt-1">11,501</div><div class="text-[10px] text-ink-300">萬元</div></div>
+          <div class="rounded-2xl bg-royal-50 border border-royal-100 p-3"><div class="text-[11px] text-ink-400">政府補助</div><div class="font-display font-extrabold text-xl text-royal mt-1">8,350</div><div class="text-[10px] text-ink-300">萬元</div></div>
+          <div class="rounded-2xl bg-teal-50 border border-teal-100 p-3"><div class="text-[11px] text-ink-400">待募集</div><div class="font-display font-extrabold text-xl text-teal-700 mt-1">3,151</div><div class="text-[10px] text-ink-300">萬元</div></div>
+        </div>
+        <div class="mt-4 h-3 rounded-full overflow-hidden flex gap-[2px]" role="img" aria-label="政府補助占 72.6%，待募集占 27.4%">
+          <div class="bg-royal" style="width:72.6%"></div><div class="bg-teal hatch" style="width:27.4%"></div>
+        </div>
+        <div class="mt-2 flex justify-between text-xs text-ink-400"><span>政府補助 72.6%</span><span>待募集 27.4%</span></div>
+        <div class="mt-6 rounded-2xl bg-white border border-teal-100 p-4">
+          <div class="flex justify-between items-baseline text-sm"><span class="font-bold text-ink-700">企業募款進度</span><span class="font-mono text-xs text-ink-400"><b class="text-teal-700 text-sm" data-sp="pct">0%</b> / 3,151 萬</span></div>
+          <div class="mt-2 h-2.5 rounded-full bg-pale overflow-hidden"><div class="h-full rounded-full bg-teal transition-all duration-1000" data-sp="bar" style="width:0"></div></div>
+          <div class="mt-2 text-xs text-ink-500">已募得 <b class="text-ink">NT$ <span data-sp="total">0</span></b>，尚差 <b class="text-ink">NT$ <span data-sp="left">0</span></b>　<a href="#sponsors" class="text-teal-700 hover:underline">看贊助名單 →</a></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8 reveal">
+        <div class="card rounded-3xl p-5 sm:p-7">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="font-bold">各項目預算與政府補助</div>
+              <div class="text-xs text-ink-400 mt-0.5">單位：新臺幣萬元・長條總長＝該項目預算</div>
+            </div>
+            <div class="flex items-center gap-4 text-xs text-ink-500">
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-royal"></span>政府補助</span>
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-teal hatch"></span>待募集缺口</span>
+              <button id="budgetTableBtn" class="text-teal-600 hover:underline inline-flex items-center gap-1"><i data-lucide="table" class="w-3.5 h-3.5"></i><span>表格檢視</span></button>
+            </div>
+          </div>
+          <div id="budgetChart" class="mt-6 space-y-3 relative"></div>
+          <div id="budgetTable" class="hidden mt-6 overflow-x-auto"></div>
+          <div id="budgetTip" class="pointer-events-none fixed z-[70] hidden card rounded-xl px-3 py-2 text-xs"></div>
+          <p class="mt-5 text-[11px] text-ink-400">資料來源：IChO 2027 招募贊助企畫書「預算結構與政府補助說明」。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPONSORS ============ -->
+<section id="sponsors" class="relative py-20 sm:py-28 bg-white border-t border-pale">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="reveal grid lg:grid-cols-12 gap-8 items-end">
+      <div class="lg:col-span-7">
+        <div class="text-xs tracking-[.3em] text-teal font-display font-bold">12 · OUR SPONSORS</div>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-black leading-tight">感謝這些企業與基金會<br><span class="text-grad">已經和我們站在一起</span></h2>
+        <p class="mt-3 text-ink-500">以下依大會贊助等級排列，同等級依金額與登記順序。</p>
+      </div>
+      <div class="lg:col-span-5 card rounded-2xl p-5">
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div><div class="text-[11px] text-ink-400">贊助單位</div><div class="font-display text-2xl font-extrabold text-ink"><span data-sp="count">0</span><span class="text-sm text-ink-400"> 家</span></div></div>
+          <div><div class="text-[11px] text-ink-400">累計金額</div><div class="font-display text-2xl font-extrabold text-teal-700"><span data-sp="wan">0</span><span class="text-sm text-ink-400"> 萬</span></div></div>
+          <div><div class="text-[11px] text-ink-400">缺口達成</div><div class="font-display text-2xl font-extrabold text-royal" data-sp="pct">0%</div></div>
+        </div>
+        <div class="mt-4 h-2 rounded-full bg-pale overflow-hidden"><div class="h-full rounded-full bg-brand transition-all duration-1000" data-sp="bar" style="width:0"></div></div>
+      </div>
+    </div>
+    <div id="sponsorWall" class="mt-10 space-y-8"></div>
+    <div class="reveal mt-10 rounded-2xl bg-mist border border-pale p-5 sm:p-6 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+      <div class="flex items-center gap-3"><div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0"><i data-lucide="sparkles" class="w-5 h-5"></i></div>
+        <div><div class="font-bold">貴企業的名字，也可以出現在這裡</div><div class="text-sm text-ink-500">NT$ 10,000 起即可參與，或認養一支國家代表隊。可編列明年度預算，款項於 2027 年 5 月前入帳即可。</div></div></div>
+      <button data-open-form class="btn-primary px-5 py-3 rounded-xl text-sm inline-flex items-center gap-2 shrink-0"><i data-lucide="hand-heart" class="w-4 h-4"></i>加入贊助行列</button>
     </div>
   </div>
 </section>
@@ -846,7 +873,7 @@
    ========================================================= */
 const DEMO_STATUS = {
   // 例：jp:{ status:'adopted', sponsor:'企業名稱' }, fr:{ status:'talking' },
-  cu:{ status:'talking' },
+  cu:{ status:'adopted', sponsor:'' },
 };
 
 /* =========================================================
@@ -1004,7 +1031,7 @@ const BREAKDOWN = [
 ];
 
 const ITEMS = [
-  { key:'del',   name:'認養國家隊',          en:'Adopt a Delegation',  unit:'隊',          price:50000, max:20, icon:'flag',     desc:'禮品包＋夜市宴＋閉幕晚宴＋品牌立牌', ppl:10, flagship:true, when:'全程' },
+  { key:'del',   name:'認養國家隊',          en:'Support a Delegation', unit:'隊',          price:50000, max:20, icon:'flag',     desc:'禮品包＋夜市宴＋閉幕晚宴＋品牌立牌', ppl:10, flagship:true, when:'全程' },
   { key:'table', name:'惜別晚宴桌次認養',     en:'Farewell Gala Table', unit:'桌',          price:20000, max:20, icon:'wine',     desc:'台北國際會議中心（TICC）閉幕晚宴，每桌 10 席', ppl:10, when:'7/27（二）晚・TICC' },
   { key:'night', name:'夜市團圓宴餐券認養',   en:'Night Market Feast',  unit:'單位（10 人）', price:10000, max:20, icon:'utensils', desc:'花博公園爭豔館夜市團圓宴，每單位 10 人份', ppl:10, when:'7/24（六）晚・花博' },
   { key:'gift',  name:'大會官方迎賓禮品包',   en:'Welcome Gift Pack',   unit:'單位（10 份）', price:10000, max:20, icon:'gift',     desc:'代表團抵達報到時發放', ppl:10, when:'7/19（一）抵達日' },
@@ -1347,7 +1374,7 @@ function renderGrid() {
         <div class="text-[11px] text-ink-400 font-display truncate">${esc(c.en)}</div>
       </div>
       <div class="mt-3 pt-2.5 border-t border-pale flex items-center justify-between text-xs gap-2">
-        ${c.status === 'adopted' ? `<span class="text-royal font-bold truncate">× ${esc(c.sponsor)}</span>`
+        ${c.status === 'adopted' ? `<span class="text-royal font-bold truncate">${c.sponsor ? '× ' + esc(c.sponsor) : '已完成認養'}</span>`
           : c.status === 'talking' ? `<span class="text-amber-700 truncate">企業洽談中</span>`
           : `<span class="font-mono text-ink-500">NT$ 50,000</span>`}
         <i data-lucide="arrow-up-right" class="w-4 h-4 text-ink-300 shrink-0"></i>
@@ -1402,7 +1429,7 @@ function setupMapTip() {
     if (!n) { tip.classList.add('hidden'); return; }
     const c = COUNTRIES.find(x => x.code === n.dataset.code);
     tip.innerHTML = `<div class="flex items-center gap-2">${flagHTML(c.code, "w-6")}<b>${esc(teamName(c))}</b>${badge(c.status)}</div>
-      <div class="mt-1 text-ink-500">${c.status === 'adopted' ? `榮譽贊助：<b class="text-royal">${esc(c.sponsor)}</b>` : '點擊查看認養詳情'}</div>`;
+      <div class="mt-1 text-ink-500">${c.status === 'adopted' ? (c.sponsor ? `榮譽贊助：<b class="text-royal">${esc(c.sponsor)}</b>` : '已由企業認養') : '點擊查看認養詳情'}</div>`;
     const r = wrap.getBoundingClientRect();
     tip.classList.remove('hidden');
     let x = e.clientX - r.left + 14, y = e.clientY - r.top + 14;
@@ -1491,7 +1518,7 @@ function openCountry(code) {
               <div class="text-[9px] tracking-[.25em] text-ink-400">榮譽贊助 · PROUDLY SPONSORED BY</div>
               <div class="mt-2 mx-auto inline-flex items-center gap-2 rounded-lg bg-mist ring-1 ring-pale px-3 py-1.5 max-w-full">
                 <i data-lucide="building-2" class="w-4 h-4 text-teal shrink-0"></i>
-                <span id="placardName" class="text-royal font-black text-base truncate">${adopted ? esc(c.sponsor) : '貴企業名稱'}</span>
+                <span id="placardName" class="text-royal font-black text-base truncate">${adopted ? esc(c.sponsor || '已認養企業') : '貴企業名稱'}</span>
               </div>
             </div>
           </div>
@@ -1503,7 +1530,7 @@ function openCountry(code) {
           <input id="previewInput" maxlength="18" class="field mt-1.5" placeholder="例：○○科技"></label>`}
         <div class="mt-4 rounded-xl bg-white border border-pale p-4 text-sm">
           <div class="text-xs text-ink-400 flex items-center gap-1.5"><i data-lucide="message-square-heart" class="w-3.5 h-3.5 text-teal"></i>專屬感謝賀詞</div>
-          <p class="mt-1.5 leading-relaxed">「感謝 <b id="greetName" class="text-royal">${adopted ? esc(c.sponsor) : '貴企業'}</b> 認養${esc(tn)}，與世界青年一同探索化學之美。GO GREEN! GO EARTH!」</p>
+          <p class="mt-1.5 leading-relaxed">「感謝 <b id="greetName" class="text-royal">${adopted ? esc(c.sponsor || '認養企業') : '貴企業'}</b> 認養${esc(tn)}，與世界青年一同探索化學之美。GO GREEN! GO EARTH!」</p>
         </div>
         <div class="mt-3 rounded-xl bg-white border border-pale p-4 text-sm flex gap-3 items-center">
           <div class="w-9 h-9 rounded-lg bg-royal-50 flex items-center justify-center shrink-0"><i data-lucide="map-pin" class="w-4 h-4 text-royal"></i></div>
@@ -1512,7 +1539,7 @@ function openCountry(code) {
       </div>
     </div>
     <div class="px-6 sm:px-8 pb-6 sm:pb-8 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between border-t border-pale pt-5">
-      <div class="text-xs text-ink-400">${adopted ? `本隊已由 <b class="text-royal">${esc(c.sponsor)}</b> 認養。` : c.status === 'talking' ? '已有企業在洽談，可以登記聯合認養或候補。' : '本隊開放企業認養，名額確認後即保留。'}</div>
+      <div class="text-xs text-ink-400">${adopted ? (c.sponsor ? `本隊已由 <b class="text-royal">${esc(c.sponsor)}</b> 認養。` : '本隊已由企業完成認養。') : c.status === 'talking' ? '已有企業在洽談，可以登記聯合認養或候補。' : '本隊開放企業認養，名額確認後即保留。'}</div>
       ${cta}
     </div>`;
   icons();
